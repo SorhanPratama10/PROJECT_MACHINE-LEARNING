@@ -1,0 +1,9 @@
+Model,Kelompok,CV RMSE,CV std,RMSE latih,MAE uji,RMSE uji,R² uji,Prediksi negatif (uji)
+Rata-rata (pembanding),pembanding,653.0108,14.3324,652.92,502.4989,600.1569,-0.0346,0
+OLS,linear,376.7206,4.2019,372.4415,284.7823,376.3779,0.5931,158
+Ridge,linear,376.7172,4.1317,372.4438,284.6354,376.1589,0.5936,158
+Lasso,linear,376.7206,4.2018,372.4415,284.7821,376.3777,0.5931,158
+Random Forest,baseline,203.8104,10.7367,70.1871,135.2985,209.546,0.8739,0
+OLS (target log),eksperimen log,381.4273,15.0956,377.4876,231.8509,372.2403,0.602,1
+Ridge (target log),eksperimen log,381.4273,15.0956,377.4876,231.8509,372.2404,0.602,1
+Lasso (target log),eksperimen log,381.4293,15.0963,377.4894,231.8501,372.2374,0.602,1
